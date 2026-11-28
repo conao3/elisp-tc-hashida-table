@@ -1,4 +1,8 @@
-# tc-hashida-table.el
+<p align="center"><img src="docs/assets/banner.png" alt="tc-hashida-table: Shows Hashida-table key sequences for Japanese T-Code input in Emacs" width="880"></p>
+<p align="center"><strong>Shows Hashida-table key sequences for Japanese T-Code input in Emacs</strong></p>
+<p align="center"><a href="https://elispore.conao3.com/?q=repo:conao3/elisp-tc-hashida-table"><img src="https://img.shields.io/static/v1?label=elispore&message=elisp-tc-hashida-table&color=c96442" alt="Elispore"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/elisp-tc-hashida-table" alt="License"></a> <a href="https://github.com/conao3/elisp-tc-hashida-table/stargazers"><img src="https://img.shields.io/github/stars/conao3/elisp-tc-hashida-table?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#installation">Install</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+<h1>tc-hashida-table</h1>
 
 An Emacs package for visualizing Hashida-table keyboard layouts for Japanese T-Code input.
 
