@@ -24,6 +24,9 @@
 
 ;;; Code:
 
+(require 'cl-lib)
+(require 'svg)
+
 (defvar tc-hashida-table--keyboard "1234567890qwertyuiopasdfghjkl;zxcvbnm,./")
 
 (defvar tc-hashida-table--d 5.0)
