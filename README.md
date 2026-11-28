@@ -30,6 +30,10 @@ To display the Hiragana reference table:
 M-x tc-hashida-table-hiragana
 ```
 
+<img src="images/hiragana.png" width="596" alt="The *hashida-table* buffer listing Hiragana characters with their keyboard diagrams">
+
+Captured with `emacs -Q` and the `modus-operandi` theme.
+
 This opens a buffer showing all basic Hiragana characters alongside their keyboard sequence visualizations. Each row displays:
 - The Hiragana character
 - SVG diagrams showing which keys to press (black circle = first key, outlined circle = second key)
